@@ -1,0 +1,13 @@
+[
+  {
+    "IndexName": "status_sort",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        { "Name": "status", "Direction": "1" },
+        { "Name": "sort", "Direction": "1" }
+      ],
+      "MgoIsUnique": false,
+      "MgoIsSparse": false
+    }
+  }
+]

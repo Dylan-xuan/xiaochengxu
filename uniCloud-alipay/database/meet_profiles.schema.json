@@ -1,0 +1,68 @@
+{
+  "bsonType": "object",
+  "required": ["nickname", "age", "height", "status"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "嘉宾 ID"
+    },
+    "nickname": {
+      "bsonType": "string",
+      "title": "英文展示名"
+    },
+    "age": {
+      "bsonType": "int",
+      "title": "年龄"
+    },
+    "height": {
+      "bsonType": "int",
+      "title": "身高"
+    },
+    "avatarColor": {
+      "bsonType": "string",
+      "title": "头像色块"
+    },
+    "tags": {
+      "bsonType": "array",
+      "title": "展示标签",
+      "arrayType": "string"
+    },
+    "intro": {
+      "bsonType": "string",
+      "title": "一句话简介"
+    },
+    "job": {
+      "bsonType": "string",
+      "title": "职业"
+    },
+    "marryPlan": {
+      "bsonType": "string",
+      "title": "婚期意向"
+    },
+    "about": {
+      "bsonType": "string",
+      "title": "关于我"
+    },
+    "matchReason": {
+      "bsonType": "string",
+      "title": "推荐理由"
+    },
+    "status": {
+      "bsonType": "string",
+      "title": "状态",
+      "enum": [
+        { "value": "active", "text": "推荐中" },
+        { "value": "hidden", "text": "已隐藏" }
+      ]
+    },
+    "sort": {
+      "bsonType": "int",
+      "title": "推荐排序"
+    }
+  }
+}

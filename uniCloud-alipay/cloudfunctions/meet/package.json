@@ -1,0 +1,7 @@
+{
+  "name": "meet",
+  "version": "1.0.0",
+  "description": "首页今日缘分云对象",
+  "main": "index.obj.js",
+  "dependencies": {}
+}

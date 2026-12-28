@@ -1,0 +1,13 @@
+[
+  {
+    "IndexName": "viewer_date_unique",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        { "Name": "viewerId", "Direction": "1" },
+        { "Name": "date", "Direction": "1" }
+      ],
+      "MgoIsUnique": true,
+      "MgoIsSparse": false
+    }
+  }
+]

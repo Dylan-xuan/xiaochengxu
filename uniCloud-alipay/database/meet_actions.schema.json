@@ -1,0 +1,40 @@
+{
+  "bsonType": "object",
+  "required": ["viewerId", "profileId", "type", "date"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "记录 ID"
+    },
+    "viewerId": {
+      "bsonType": "string",
+      "title": "浏览者标识"
+    },
+    "profileId": {
+      "bsonType": "string",
+      "title": "嘉宾 ID"
+    },
+    "type": {
+      "bsonType": "string",
+      "title": "操作类型",
+      "enum": [
+        { "value": "like", "text": "心动" },
+        { "value": "apply", "text": "想认识" },
+        { "value": "skip", "text": "跳过" }
+      ]
+    },
+    "date": {
+      "bsonType": "string",
+      "title": "上海日期 YYYY-MM-DD"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "title": "创建时间"
+    }
+  }
+}

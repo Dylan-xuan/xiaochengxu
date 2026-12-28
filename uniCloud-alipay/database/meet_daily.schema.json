@@ -1,0 +1,40 @@
+{
+  "bsonType": "object",
+  "required": ["viewerId", "date", "profileIds"],
+  "permission": {
+    "read": false,
+    "create": false,
+    "update": false,
+    "delete": false
+  },
+  "properties": {
+    "_id": {
+      "description": "记录 ID"
+    },
+    "viewerId": {
+      "bsonType": "string",
+      "title": "浏览者标识"
+    },
+    "date": {
+      "bsonType": "string",
+      "title": "上海日期 YYYY-MM-DD"
+    },
+    "profileIds": {
+      "bsonType": "array",
+      "title": "今日推荐嘉宾",
+      "arrayType": "string"
+    },
+    "quota": {
+      "bsonType": "int",
+      "title": "当日推荐额度"
+    },
+    "resetAt": {
+      "bsonType": "timestamp",
+      "title": "重置时间"
+    },
+    "createdAt": {
+      "bsonType": "timestamp",
+      "title": "创建时间"
+    }
+  }
+}

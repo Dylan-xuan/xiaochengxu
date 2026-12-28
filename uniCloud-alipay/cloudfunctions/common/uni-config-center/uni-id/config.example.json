@@ -1,0 +1,25 @@
+{
+  "passwordSecret": [
+    {
+      "type": "hmac-sha256",
+      "version": 1,
+      "value": "replace-with-your-password-secret"
+    }
+  ],
+  "passwordStrength": "medium",
+  "tokenSecret": "replace-with-your-token-secret",
+  "tokenExpiresIn": 7200,
+  "tokenExpiresThreshold": 3600,
+  "passwordErrorLimit": 6,
+  "passwordErrorRetryTime": 3600,
+  "mp-weixin": {
+    "tokenExpiresIn": 259200,
+    "tokenExpiresThreshold": 86400,
+    "oauth": {
+      "weixin": {
+        "appid": "your-weixin-appid",
+        "appsecret": "your-weixin-appsecret"
+      }
+    }
+  }
+}

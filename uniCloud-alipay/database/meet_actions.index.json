@@ -1,0 +1,25 @@
+[
+  {
+    "IndexName": "viewer_profile_date",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        { "Name": "viewerId", "Direction": "1" },
+        { "Name": "profileId", "Direction": "1" },
+        { "Name": "date", "Direction": "1" }
+      ],
+      "MgoIsUnique": true,
+      "MgoIsSparse": false
+    }
+  },
+  {
+    "IndexName": "viewer_date",
+    "MgoKeySchema": {
+      "MgoIndexKeys": [
+        { "Name": "viewerId", "Direction": "1" },
+        { "Name": "date", "Direction": "1" }
+      ],
+      "MgoIsUnique": false,
+      "MgoIsSparse": false
+    }
+  }
+]

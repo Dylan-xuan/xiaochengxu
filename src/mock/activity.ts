@@ -1,0 +1,60 @@
+import type { ActivityItem } from '@/types/activity'
+
+export const ACTIVITY_FILTERS = [
+  { key: 'all', label: '全部' },
+  { key: 'boardgame', label: '桌游' },
+  { key: 'cycling', label: '骑行' },
+  { key: 'frisbee', label: '飞盘' },
+  { key: 'coffee', label: '咖啡换桌' },
+] as const
+
+export const MOCK_ACTIVITIES: ActivityItem[] = [
+  {
+    id: '1',
+    title: '徐汇桌游夜 · 破冰专场',
+    category: 'boardgame',
+    coverColor: 'linear-gradient(135deg, #ff9a4d 0%, #ff6b00 55%, #e85d04 100%)',
+    coverLabel: 'BOARD GAME',
+    district: '徐汇',
+    timeText: '周六 19:30',
+    remainSeats: 6,
+    totalSeats: 12,
+    feeText: '¥68/人',
+  },
+  {
+    id: '2',
+    title: '外滩骑行 · 夜景同城局',
+    category: 'cycling',
+    coverColor: 'linear-gradient(135deg, #38bdf8 0%, #0ea5e9 50%, #0284c7 100%)',
+    coverLabel: 'CITY RIDE',
+    district: '黄浦',
+    timeText: '周日 16:00',
+    remainSeats: 4,
+    totalSeats: 20,
+    feeText: '免费',
+  },
+  {
+    id: '3',
+    title: '世纪公园飞盘入门局',
+    category: 'frisbee',
+    coverColor: 'linear-gradient(135deg, #4ade80 0%, #22c55e 50%, #16a34a 100%)',
+    coverLabel: 'FRISBEE',
+    district: '浦东',
+    timeText: '周六 14:00',
+    remainSeats: 8,
+    totalSeats: 16,
+    feeText: '¥39/人',
+  },
+  {
+    id: '4',
+    title: '静安咖啡八分钟换桌',
+    category: 'coffee',
+    coverColor: 'linear-gradient(135deg, #c4a484 0%, #a67c52 55%, #8b5e3c 100%)',
+    coverLabel: 'COFFEE',
+    district: '静安',
+    timeText: '周日 15:00',
+    remainSeats: 2,
+    totalSeats: 18,
+    feeText: '¥99/人',
+  },
+]
